@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the art of fine fragrance at Perfume Boutique. Explore fictional floral, woody, amber, fresh and signature fragrance collections.">
+  <meta name="theme-color" content="#30212D">
+  <title>Perfume Boutique | The Art of Fine Fragrance</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    <p>A world of fragrance, emotion and timeless elegance</p>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Perfume Boutique home">
+        <span class="brand-mark">P</span>
+        <span class="brand-name">Perfume <small>Boutique</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <div class="nav-dropdown">
+          <button class="dropdown-toggle" type="button">Collections <span>⌄</span></button>
+          <div class="dropdown-menu">
+            <a href="#collections">All Fragrances</a>
+            <a href="#families">Floral Fragrances</a>
+            <a href="#families">Woody Fragrances</a>
+            <a href="#families">Oriental & Amber</a>
+            <a href="#families">Fresh & Aquatic</a>
+            <a href="#gifts">Gift Collection</a>
+          </div>
+        </div>
+        <a href="#experience">Boutique Experience</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-backdrop"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="eyebrow light-eyebrow">THE WORLD OF FINE FRAGRANCE</span>
+          <h1>A Fragrance That Becomes <em>Your Signature.</em></h1>
+          <p>Discover captivating fragrance collections inspired by elegance, emotion, and individuality.</p>
+          <div class="hero-actions">
+            <a href="#collections" class="btn btn-gold">Explore Collections</a>
+            <a href="#about" class="btn btn-outline-light">Discover Our Story</a>
+          </div>
+          <div class="hero-caption"><span></span> SCENT IS THE ART OF MEMORY</div>
+        </div>
+
+        <div class="hero-visual image-placeholder placeholder-hero reveal">
+          <span class="image-label">Hero Perfume Bottle Image</span>
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-bottle">
+            <div class="bottle-cap"></div>
+            <div class="bottle-neck"></div>
+            <div class="bottle-body"><span>PB</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <!-- Intro -->
+    <section class="section intro-section" id="about">
+      <div class="container intro-grid">
+        <div class="intro-visual image-placeholder placeholder-intro reveal">
+          <span class="image-label">Luxury Fragrance Composition</span>
+          <div class="decorative-bottle">
+            <div class="decorative-cap"></div>
+            <div class="decorative-glass"><span>ESSENCE</span></div>
+          </div>
+          <span class="visual-number">01</span>
+        </div>
+
+        <div class="intro-copy reveal">
+          <span class="eyebrow">A WORLD OF ELEGANCE</span>
+          <h2>The Art of <em>Fine Fragrance</em></h2>
+          <p>Welcome to Perfume Boutique, a fictional fragrance destination celebrating the beauty of scent. Explore thoughtfully curated fragrance concepts inspired by nature, memories, emotions, and timeless sophistication.</p>
+          <p>From delicate florals to deep woody accords, every fragrance tells a story and invites you to discover a new expression of yourself.</p>
+          <a href="#philosophy" class="text-link">Discover Our Philosophy <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fragrance Families -->
+    <section class="section families-section" id="families">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">EXPLORE BY PERSONALITY</span>
+          <h2>Find Your Fragrance <em>Family</em></h2>
+          <p>Every scent has a character. Discover the fragrance family that speaks to you.</p>
+        </div>
+
+        <div class="family-grid">
+          <a class="family-card reveal" href="#collections" data-family-link="Floral">
+            <div class="family-image image-placeholder floral-placeholder"><span class="image-label">Floral Image</span></div>
+            <div class="family-info"><span>01 / ROMANTIC</span><h3>Floral</h3><p>Soft petals, delicate blooms and graceful elegance.</p><b>Explore <span>↗</span></b></div>
+          </a>
+          <a class="family-card reveal" href="#collections" data-family-link="Woody">
+            <div class="family-image image-placeholder woody-placeholder"><span class="image-label">Woody Image</span></div>
+            <div class="family-info"><span>02 / EARTHY</span><h3>Woody</h3><p>Warm woods, rich textures and quiet confidence.</p><b>Explore <span>↗</span></b></div>
+          </a>
+          <a class="family-card reveal" href="#collections" data-family-link="Oriental & Amber">
+            <div class="family-image image-placeholder amber-placeholder"><span class="image-label">Amber Image</span></div>
+            <div class="family-info"><span>03 / OPULENT</span><h3>Oriental & Amber</h3><p>Resins, spices and enveloping warmth.</p><b>Explore <span>↗</span></b></div>
+          </a>
+          <a class="family-card reveal" href="#collections" data-family-link="Fresh & Aquatic">
+            <div class="family-image image-placeholder fresh-placeholder"><span class="image-label">Fresh Image</span></div>
+            <div class="family-info"><span>04 / REFRESHING</span><h3>Fresh & Aquatic</h3><p>Airy accords inspired by water and open skies.</p><b>Explore <span>↗</span></b></div>
+          </a>
+          <a class="family-card reveal" href="#collections" data-family-link="Citrus">
+            <div class="family-image image-placeholder citrus-placeholder"><span class="image-label">Citrus Image</span></div>
+            <div class="family-info"><span>05 / BRIGHT</span><h3>Citrus</h3><p>Bright zest, sparkling freshness and energy.</p><b>Explore <span>↗</span></b></div>
+          </a>
+          <a class="family-card reveal" href="#collections" data-family-link="Gourmand">
+            <div class="family-image image-placeholder gourmand-placeholder"><span class="image-label">Gourmand Image</span></div>
+            <div class="family-info"><span>06 / INDULGENT</span><h3>Gourmand</h3><p>Comforting vanilla, sweet warmth and depth.</p><b>Explore <span>↗</span></b></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Collection -->
+    <section class="section collection-section" id="collections">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">THE SIGNATURE EDIT</span>
+          <h2>Fragrances Worth <em>Remembering</em></h2>
+          <p>Meet a collection of fictional fragrance concepts, each with its own distinctive character.</p>
+        </div>
+
+        <div class="collection-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter fragrances">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Floral">Floral</button>
+            <button class="filter-btn" data-filter="Woody">Woody</button>
+            <button class="filter-btn" data-filter="Oriental & Amber">Amber</button>
+            <button class="filter-btn" data-filter="Fresh & Aquatic">Fresh</button>
+            <button class="filter-btn" data-filter="Citrus">Citrus</button>
+            <button class="filter-btn" data-filter="Gourmand">Gourmand</button>
+          </div>
+          <span class="demo-label">ILLUSTRATIVE DEMO PRICES</span>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card reveal" data-family="Floral" data-name="Velvet Bloom" data-price="₹2,450" data-notes="Rose petals, peony, soft musk" data-description="A graceful floral composition inspired by a garden in the first light of morning.">
+            <div class="product-image image-placeholder product-floral"><span class="image-label">Velvet Bloom Bottle</span><span class="product-index">01</span></div>
+            <div class="product-details"><span class="product-family">FLORAL</span><h3>Velvet Bloom</h3><p>Rose · Peony · Soft Musk</p><div class="product-bottom"><strong>₹2,450</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+
+          <article class="product-card reveal" data-family="Oriental & Amber" data-name="Amber Royale" data-price="₹3,200" data-notes="Amber, saffron, vanilla resin" data-description="A rich amber-inspired fragrance concept with warm spice and a smooth resinous finish.">
+            <div class="product-image image-placeholder product-amber"><span class="image-label">Amber Royale Bottle</span><span class="product-index">02</span></div>
+            <div class="product-details"><span class="product-family">ORIENTAL & AMBER</span><h3>Amber Royale</h3><p>Amber · Saffron · Vanilla</p><div class="product-bottom"><strong>₹3,200</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+
+          <article class="product-card reveal" data-family="Woody" data-name="Midnight Oud" data-price="₹3,850" data-notes="Oud, cedarwood, smoky incense" data-description="An atmospheric woody fragrance concept with smoky depth, polished woods and a mysterious character.">
+            <div class="product-image image-placeholder product-oud"><span class="image-label">Midnight Oud Bottle</span><span class="product-index">03</span></div>
+            <div class="product-details"><span class="product-family">WOODY</span><h3>Midnight Oud</h3><p>Oud · Cedarwood · Incense</p><div class="product-bottom"><strong>₹3,850</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+
+          <article class="product-card reveal" data-family="Citrus" data-name="Citrus Whisper" data-price="₹2,150" data-notes="Bergamot, mandarin, white tea" data-description="A bright and uplifting citrus concept with sparkling zest and a clean, delicate finish.">
+            <div class="product-image image-placeholder product-citrus"><span class="image-label">Citrus Whisper Bottle</span><span class="product-index">04</span></div>
+            <div class="product-details"><span class="product-family">CITRUS</span><h3>Citrus Whisper</h3><p>Bergamot · Mandarin · White Tea</p><div class="product-bottom"><strong>₹2,150</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+
+          <article class="product-card reveal" data-family="Floral" data-name="Rose Éternelle" data-price="₹2,950" data-notes="Damask rose, iris, powdery musk" data-description="A romantic rose-led concept balanced with soft iris and an elegant powdery finish.">
+            <div class="product-image image-placeholder product-rose"><span class="image-label">Rose Éternelle Bottle</span><span class="product-index">05</span></div>
+            <div class="product-details"><span class="product-family">FLORAL</span><h3>Rose Éternelle</h3><p>Damask Rose · Iris · Musk</p><div class="product-bottom"><strong>₹2,950</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+
+          <article class="product-card reveal" data-family="Fresh & Aquatic" data-name="Ocean Mist" data-price="₹2,300" data-notes="Sea salt, marine accord, driftwood" data-description="A fresh aquatic concept inspired by ocean air, cool water and sunlit driftwood.">
+            <div class="product-image image-placeholder product-ocean"><span class="image-label">Ocean Mist Bottle</span><span class="product-index">06</span></div>
+            <div class="product-details"><span class="product-family">FRESH & AQUATIC</span><h3>Ocean Mist</h3><p>Sea Salt · Marine · Driftwood</p><div class="product-bottom"><strong>₹2,300</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+
+          <article class="product-card reveal" data-family="Oriental & Amber" data-name="Golden Saffron" data-price="₹3,450" data-notes="Saffron, cardamom, golden woods" data-description="A warm spicy composition inspired by glowing saffron, aromatic cardamom and golden woods.">
+            <div class="product-image image-placeholder product-saffron"><span class="image-label">Golden Saffron Bottle</span><span class="product-index">07</span></div>
+            <div class="product-details"><span class="product-family">ORIENTAL & AMBER</span><h3>Golden Saffron</h3><p>Saffron · Cardamom · Woods</p><div class="product-bottom"><strong>₹3,450</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+
+          <article class="product-card reveal" data-family="Gourmand" data-name="Vanilla Noir" data-price="₹2,750" data-notes="Vanilla bean, cacao, tonka" data-description="A comforting gourmand concept with creamy vanilla, delicate cacao and a soft tonka finish.">
+            <div class="product-image image-placeholder product-vanilla"><span class="image-label">Vanilla Noir Bottle</span><span class="product-index">08</span></div>
+            <div class="product-details"><span class="product-family">GOURMAND</span><h3>Vanilla Noir</h3><p>Vanilla · Cacao · Tonka</p><div class="product-bottom"><strong>₹2,750</strong><button class="view-product" type="button">View Fragrance ↗</button></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div class="modal" id="productModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" type="button" aria-label="Close details" data-close-modal>×</button>
+        <span class="eyebrow">THE FRAGRANCE PROFILE</span>
+        <h2 id="modalTitle">Fragrance Name</h2>
+        <p class="modal-price" id="modalPrice"></p>
+        <p id="modalDescription"></p>
+        <div class="modal-notes"><strong>Key Notes</strong><span id="modalNotes"></span></div>
+        <a href="#contact" class="btn btn-gold" id="modalEnquire">Enquire About This Fragrance</a>
+        <p class="modal-disclaimer">Fictional fragrance concept. Illustrative demo price only.</p>
+      </div>
+    </div>
+
+    <!-- Notes -->
+    <section class="section notes-section" id="notes">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">UNDERSTANDING THE COMPOSITION</span>
+          <h2>The Language of <em>Fragrance Notes</em></h2>
+          <p>A fragrance unfolds in layers. Each stage brings a new dimension to its story.</p>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card reveal">
+            <div class="note-visual image-placeholder top-note"><span class="image-label">Citrus & Fresh Ingredients</span><span class="note-number">01</span></div>
+            <div class="note-copy"><span>THE FIRST IMPRESSION</span><h3>Top Notes</h3><p>The first impression of a fragrance. These lighter notes introduce the scent with a bright, inviting opening.</p><small>Examples: Bergamot, lemon, mandarin</small></div>
+          </article>
+          <article class="note-card reveal">
+            <div class="note-visual image-placeholder heart-note"><span class="image-label">Flowers & Aromatic Ingredients</span><span class="note-number">02</span></div>
+            <div class="note-copy"><span>THE HEART OF THE SCENT</span><h3>Heart Notes</h3><p>The character and central personality of the scent, often revealing its signature floral or aromatic character.</p><small>Examples: Rose, jasmine, lavender</small></div>
+          </article>
+          <article class="note-card reveal">
+            <div class="note-visual image-placeholder base-note"><span class="image-label">Woods & Resins</span><span class="note-number">03</span></div>
+            <div class="note-copy"><span>THE LASTING IMPRESSION</span><h3>Base Notes</h3><p>The deeper notes that create a lasting impression, adding warmth, depth and richness to the composition.</p><small>Examples: Cedarwood, amber, musk</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Story -->
+    <section class="featured-story">
+      <div class="container story-grid">
+        <div class="story-image image-placeholder reveal">
+          <span class="image-label">Midnight Oud Editorial Image</span>
+          <div class="story-stamp">THE<br>AFTER<br>DARK EDIT</div>
+        </div>
+        <div class="story-copy reveal">
+          <span class="eyebrow light-eyebrow">A SIGNATURE FRAGRANCE STORY</span>
+          <h2>Beyond a Scent.<br><em>It's an Experience.</em></h2>
+          <p>Meet Midnight Oud, a fictional fragrance concept inspired by quiet evenings, warm woods and the atmosphere of a candlelit room.</p>
+          <div class="scent-profile">
+            <div><span>TOP NOTES</span><strong>Black Pepper · Saffron</strong></div>
+            <div><span>HEART NOTES</span><strong>Oud Accord · Rose</strong></div>
+            <div><span>BASE NOTES</span><strong>Cedarwood · Amber · Musk</strong></div>
+          </div>
+          <p class="story-mood"><strong>Mood:</strong> Mysterious, confident and refined.<br><strong>Occasion:</strong> Evening gatherings and special moments.</p>
+          <a href="#contact" class="text-link gold-link">Enquire About Midnight Oud <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Occasions -->
+    <section class="section occasion-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">SCENTS FOR EVERY CHAPTER</span>
+          <h2>For Every <em>Occasion</em></h2>
+          <p>Explore fragrance moods inspired by the moments that make life memorable.</p>
+        </div>
+        <div class="occasion-grid">
+          <article class="occasion-card reveal"><div class="occasion-image image-placeholder occasion-day"><span class="image-label">Everyday Elegance</span></div><div><span>01</span><h3>Everyday Elegance</h3><p>Subtle, fresh and effortlessly graceful.</p></div></article>
+          <article class="occasion-card reveal"><div class="occasion-image image-placeholder occasion-evening"><span class="image-label">Evening Sophistication</span></div><div><span>02</span><h3>Evening Sophistication</h3><p>Deep, expressive scents for after-dark moments.</p></div></article>
+          <article class="occasion-card reveal"><div class="occasion-image image-placeholder occasion-celebration"><span class="image-label">Special Celebrations</span></div><div><span>03</span><h3>Special Celebrations</h3><p>Memorable fragrance ideas for meaningful days.</p></div></article>
+          <article class="occasion-card reveal"><div class="occasion-image image-placeholder occasion-gift"><span class="image-label">Thoughtful Gifting</span></div><div><span>04</span><h3>Thoughtful Gifting</h3><p>Beautiful scent-inspired gestures for someone special.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boutique Experience -->
+    <section class="section experience-section" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-copy reveal">
+          <span class="eyebrow">A MOMENT TO DISCOVER</span>
+          <h2>Discover Your Fragrance in a <em>Refined Setting</em></h2>
+          <p>Imagine a welcoming boutique environment where fragrance discovery feels personal and unhurried. Explore scent families, learn about fragrance notes and find inspiration through a considered presentation of each fragrance concept.</p>
+          <p>This imagined experience is part of our fictional brand showcase and does not represent a real retail location.</p>
+          <a href="#contact" class="btn btn-dark">Explore the Experience</a>
+        </div>
+        <div class="experience-image image-placeholder reveal"><span class="image-label">Luxury Boutique Interior</span><span class="experience-caption">A STUDY IN LIGHT, TEXTURE & SCENT</span></div>
+      </div>
+    </section>
+
+    <!-- Gifts -->
+    <section class="section gift-section" id="gifts">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">THE ART OF GIVING</span>
+          <h2>Fragrance Gift <em>Collection</em></h2>
+          <p>Thoughtful fictional gift concepts designed to make every occasion feel special.</p>
+        </div>
+        <div class="gift-grid">
+          <article class="gift-card reveal"><div class="gift-image image-placeholder gift-one"><span class="image-label">Signature Gift Set</span></div><div class="gift-info"><span>GIFT EDIT 01</span><h3>Signature Fragrance Gift Set</h3><p>A curated fragrance-inspired gift presentation.</p><strong>₹4,200</strong></div></article>
+          <article class="gift-card reveal"><div class="gift-image image-placeholder gift-two"><span class="image-label">Floral Discovery Set</span></div><div class="gift-info"><span>GIFT EDIT 02</span><h3>Floral Discovery Set</h3><p>A collection concept inspired by delicate florals.</p><strong>₹1,850</strong></div></article>
+          <article class="gift-card reveal"><div class="gift-image image-placeholder gift-three"><span class="image-label">Miniature Collection</span></div><div class="gift-info"><span>GIFT EDIT 03</span><h3>Luxury Miniature Collection</h3><p>A selection of small-format fragrance concepts.</p><strong>₹2,650</strong></div></article>
+          <article class="gift-card reveal"><div class="gift-image image-placeholder gift-four"><span class="image-label">Celebration Gift Box</span></div><div class="gift-info"><span>GIFT EDIT 04</span><h3>Celebration Gift Box</h3><p>An elegant presentation for meaningful moments.</p><strong>₹3,500</strong></div></article>
+        </div>
+        <p class="price-note">All displayed prices are illustrative demo prices and do not represent real products or offers.</p>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="philosophy-section" id="philosophy">
+      <div class="container philosophy-inner reveal">
+        <span class="eyebrow light-eyebrow">OUR APPROACH TO SCENT</span>
+        <h2>Fragrance Is <em>Personal.</em></h2>
+        <p>We believe fragrance is more than a combination of notes. It is a personal expression shaped by memories, moods and moments. Our fictional boutique celebrates individual preferences and the pleasure of discovering a scent that feels uniquely yours.</p>
+        <span class="philosophy-ornament">✦</span>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">FICTIONAL CUSTOMER STORIES</span>
+          <h2>Words of <em>Appreciation</em></h2>
+          <p>Sample testimonials created only for this demo website.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal"><div class="quote-mark">“</div><p>The fragrance descriptions make exploring different scent families feel simple and enjoyable.</p><div class="testimonial-person"><span>MS</span><div><strong>Meera S.</strong><small>Sample testimonial</small></div></div></article>
+          <article class="testimonial-card reveal"><div class="quote-mark">“</div><p>I love the idea of discovering a fragrance through its notes, mood and personality.</p><div class="testimonial-person"><span>AR</span><div><strong>Arjun R.</strong><small>Sample testimonial</small></div></div></article>
+          <article class="testimonial-card reveal"><div class="quote-mark">“</div><p>The gift collection concepts feel thoughtful, elegant and beautifully presented.</p><div class="testimonial-person"><span>NK</span><div><strong>Nisha K.</strong><small>Sample testimonial</small></div></div></article>
+        </div>
+        <p class="testimonial-disclaimer">These are fictional sample testimonials, not verified customer reviews.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section">
+      <div class="container faq-grid">
+        <div class="faq-heading reveal">
+          <span class="eyebrow">A LITTLE MORE CLARITY</span>
+          <h2>Frequently Asked <em>Questions</em></h2>
+          <p>Explore a few helpful answers about fragrance families and scent discovery.</p>
+        </div>
+        <div class="faq-list reveal">
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">What are fragrance families? <span>+</span></button>
+            <div class="faq-answer"><p>Fragrance families group scents by their overall character, such as floral, woody, fresh, citrus, amber and gourmand.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">What is the difference between top, heart and base notes? <span>+</span></button>
+            <div class="faq-answer"><p>Top notes create the opening impression, heart notes form the central character, and base notes add depth to the fragrance as it develops.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">How can I choose a fragrance family? <span>+</span></button>
+            <div class="faq-answer"><p>Consider the scents you naturally enjoy. Floral notes can feel soft, woody notes warm, citrus notes bright, and aquatic notes fresh.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">Are the products and prices on this website real? <span>+</span></button>
+            <div class="faq-answer"><p>No. Perfume Boutique is a fictional demo project. All fragrance concepts, descriptions and prices are illustrative only.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="final-cta">
+      <div class="container final-cta-inner reveal">
+        <span class="eyebrow light-eyebrow">YOUR SCENT JOURNEY STARTS HERE</span>
+        <h2>Find a Scent That <em>Feels Like You.</em></h2>
+        <p>Explore fragrance families and discover your next favourite scent.</p>
+        <a href="#collections" class="btn btn-gold">Explore the Collection</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">LET'S CONNECT</span>
+          <h2>Begin Your <em>Fragrance Journey</em></h2>
+          <p>Have a question about a fragrance family, scent notes or one of our fictional gift concepts? Send us an enquiry.</p>
+
+          <div class="contact-detail"><span class="contact-icon">⌖</span><div><small>DEMO ADDRESS</small><p>Shop 00, Fragrance Avenue, Demo Layout, Hyderabad, Telangana – 500000</p></div></div>
+          <div class="contact-detail"><span class="contact-icon">✆</span><div><small>PHONE</small><p>+91 90000 00002</p></div></div>
+          <div class="contact-detail"><span class="contact-icon">✉</span><div><small>EMAIL</small><p>hello@perfumeboutique.demo</p></div></div>
+          <div class="contact-detail"><span class="contact-icon">◷</span><div><small>DEMO HOURS</small><p>Monday–Saturday, 11:00 AM–8:00 PM</p></div></div>
+          <p class="fictional-note">All business details shown are fictional placeholders for demonstration purposes.</p>
+        </div>
+
+        <form class="contact-form reveal" id="enquiryForm">
+          <div class="form-heading"><span class="eyebrow">SEND AN ENQUIRY</span><h3>We'd Love to Hear From You</h3></div>
+
+          <div class="form-row">
+            <div class="form-group"><label for="fullName">Your Name *</label><input id="fullName" name="name" type="text" placeholder="Enter your name" required minlength="2"></div>
+            <div class="form-group"><label for="phone">Phone Number *</label><input id="phone" name="phone" type="tel" placeholder="Enter phone number" required pattern="[0-9+\-\s]{10,16}"></div>
+          </div>
+
+          <div class="form-group"><label for="email">Email Address *</label><input id="email" name="email" type="email" placeholder="Enter your email" required></div>
+
+          <div class="form-row">
+            <div class="form-group"><label for="fragranceFamily">Preferred Fragrance Family</label>
+              <select id="fragranceFamily" name="fragranceFamily">
+                <option value="">Select a family</option>
+                <option>Floral</option><option>Woody</option><option>Oriental & Amber</option>
+                <option>Fresh & Aquatic</option><option>Citrus</option><option>Gourmand</option>
+                <option>Not Sure Yet</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="enquiryType">Enquiry Type</label>
+              <select id="enquiryType" name="enquiryType">
+                <option value="">Select enquiry</option>
+                <option>Fragrance Information</option><option>Gift Collection</option>
+                <option>Boutique Experience</option><option>General Enquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group"><label for="message">Your Message *</label><textarea id="message" name="message" rows="5" placeholder="Tell us what you're looking for..." required minlength="10"></textarea></div>
+
+          <button type="submit" class="btn btn-dark form-submit">Submit Enquiry <span>→</span></button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+          <small class="form-disclaimer">Demo form only. No information is sent or stored.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-about">
+        <a href="#home" class="brand footer-brand"><span class="brand-mark">P</span><span class="brand-name">Perfume <small>Boutique</small></span></a>
+        <p>A fictional fragrance destination celebrating scent, individuality and the art of fine fragrance.</p>
+        <div class="social-links">
+          <a href="#contact" aria-label="Instagram demo link">IG</a>
+          <a href="#contact" aria-label="Facebook demo link">FB</a>
+          <a href="#contact" aria-label="Pinterest demo link">PI</a>
+        </div>
+      </div>
+
+      <div class="footer-column"><h4>Explore</h4><a href="#home">Home</a><a href="#about">About Us</a><a href="#collections">Fragrance Collection</a><a href="#experience">Boutique Experience</a><a href="#contact">Contact Us</a></div>
+
+      <div class="footer-column"><h4>Fragrance Families</h4><a href="#families">Floral</a><a href="#families">Woody</a><a href="#families">Oriental & Amber</a><a href="#families">Fresh & Aquatic</a><a href="#families">Citrus & Gourmand</a></div>
+
+      <div class="footer-column"><h4>Fragrance Guide</h4><a href="#notes">Understanding Notes</a><a href="#gifts">Gift Collection</a><a href="#faq">FAQs</a><a href="#contact">Enquiries</a></div>
+
+      <div class="footer-column"><h4>Contact</h4><p>Hyderabad, Telangana, India</p><p>+91 90000 00002</p><p>hello@perfumeboutique.demo</p><p>Mon–Sat, 11 AM–8 PM</p></div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Perfume Boutique. All Rights Reserved. Demo Website.</p>
+        <div><a href="#contact">Privacy Policy</a><a href="#contact">Terms & Conditions</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
